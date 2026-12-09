@@ -123,14 +123,8 @@ python -m pytest -q      # unit tests for normalization, rules, clustering and t
 Python, PyTorch, Hugging Face Transformers, Sentence-Transformers, scikit-learn, pandas, NumPy. Trained on a
 single NVIDIA A100 GPU.
 
-## Availability
-
-Experiment logs, ablations and extended tooling are not part of this public repository.
-
 ## Reference
 
-- A. Alzahrani, *PromptGuard: a structured framework for injection-resilient language models*, Scientific Reports
-  16, 1277 (2026). https://doi.org/10.1038/s41598-025-31086-y
 - Dataset: [`ahsanayub/malicious-prompts`](https://huggingface.co/datasets/ahsanayub/malicious-prompts) (Hugging Face).
 
 ## License
